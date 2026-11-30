@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-30T04:24:52.616103-03:00",
- "generado_legible": "30/11/2026 04:24",
+ "generado": "2026-11-30T18:00:18.211852-03:00",
+ "generado_legible": "30/11/2026 18:00",
  "version_motor": "1.1.0-camara-bf-uso-dual",
  "modo_ejecucion": "rapido",
  "metricas": {
@@ -162,7 +162,7 @@
     "total": 9
    }
   ],
-  "generado": "2026-11-30T04:24:52.616103-03:00"
+  "generado": "2026-11-30T18:00:18.211852-03:00"
  },
  "proyectos": [
   {
@@ -485,7 +485,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16808",
    "sintesis": "Simple urgencia · Segundo trámite constitucional (Senado) · Cuenta del Mensaje 311-374 que retira y hace presente la urgencia Simple",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "14773-02",
@@ -1117,7 +1118,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=14773",
    "sintesis": "Simple urgencia · Segundo trámite constitucional (C.Diputados) · Cuenta del Mensaje 478-374 que retira y hace presente la urgencia Simple",
    "novedad": "",
-   "novedad_detectada": "2026-11-23T16:59:28.964651-03:00"
+   "novedad_detectada": "2026-11-23T16:59:28.964651-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18914-07",
@@ -1234,7 +1236,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18914",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-25T11:02:22.003196-03:00"
+   "novedad_detectada": "2026-11-25T11:02:22.003196-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "15975-25",
@@ -2866,7 +2869,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=15975",
    "sintesis": "Comisión Mixta por rechazo de modificaciones (Senado) · Oficio N°.",
    "novedad": "",
-   "novedad_detectada": "2026-11-16T12:21:20.271727-03:00"
+   "novedad_detectada": "2026-11-16T12:21:20.271727-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17038-03",
@@ -3043,7 +3047,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17038",
    "sintesis": "Suma urgencia · Primer trámite constitucional (Senado) · Cuenta del Mensaje 1605-373 que hace presente la urgencia Suma",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17912-25",
@@ -3257,7 +3262,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17912",
    "sintesis": "Segundo trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Seguridad Pública",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18373-07",
@@ -3386,7 +3392,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18373",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18702-05",
@@ -4113,7 +4120,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18702",
    "sintesis": "Trámite finalización en Cámara de Origen (C.Diputados) · Oficio aprobación de informe de Comisión Mixta a C.de Origen .",
    "novedad": "",
-   "novedad_detectada": "2026-11-26T18:13:20.505937-03:00"
+   "novedad_detectada": "2026-11-26T18:13:20.505937-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18761-07",
@@ -4222,7 +4230,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18761",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "16764-03",
@@ -4342,7 +4351,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16764",
    "sintesis": "Primer trámite constitucional (Senado) · La Sala acuerda refundir los proyectos de ley correspondientes a los boletines números 15.462-03, 16.764-03 y 16.783-03.",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "16928-07",
@@ -4469,7 +4479,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16928",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento.",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "16939-06",
@@ -4579,7 +4590,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16939",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Gobierno, Descentralización y Regionalización",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17161-06",
@@ -4681,7 +4693,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17161",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Gobierno Interior Nacionalidad Ciudadanía y Regionalización",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17943-25",
@@ -4830,7 +4843,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17943",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Oficio N° 20884. Comunica a la Comisión de Constitución, Legislación, Justicia y Reglamento el acuerdo de la Sala, en orden a remitirle el proyecto de ley, asignado originalmente a la Comisión de Seguridad Ciudadana.",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18420-25",
@@ -5042,7 +5056,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18420",
    "sintesis": "Simple urgencia · Primer trámite constitucional (Senado) · Cuenta del Mensaje 311-374 que retira y hace presente la urgencia Simple",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18843-07",
@@ -5159,7 +5174,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18843",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-19T09:41:09.973603-03:00"
+   "novedad_detectada": "2026-11-19T09:41:09.973603-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18869-07",
@@ -5290,7 +5306,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18869",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Oficio N° 21.742. Comunica a la Comisión de Seguridad Ciudadana el acuerdo de la Sala para remitirle el proyecto de ley.",
    "novedad": "",
-   "novedad_detectada": "2026-11-17T17:40:56.261514-03:00"
+   "novedad_detectada": "2026-11-17T17:40:56.261514-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18876-07",
@@ -5403,7 +5420,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18876",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-12T18:22:33.806270-03:00"
+   "novedad_detectada": "2026-11-12T18:22:33.806270-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18878-07",
@@ -5525,7 +5543,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18878",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento.",
    "novedad": "",
-   "novedad_detectada": "2026-11-17T17:40:56.261514-03:00"
+   "novedad_detectada": "2026-11-17T17:40:56.261514-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "16135-07",
@@ -5643,7 +5662,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16135",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento para que, de conformidad con lo dispuesto en el inciso final del artículo 27 del Reglamento del Senado, evacúe un informe sobre los criterios o parámetros de admisibilidad de los proyectos de reformas constitucionales",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "16696-07",
@@ -5762,7 +5782,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16696",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18144-07",
@@ -5905,7 +5926,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18144",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta oficio N° 255-2026 de la Corte Suprema",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18692-07",
@@ -6030,7 +6052,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18692",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18725-07",
@@ -6151,7 +6174,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18725",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18732-07",
@@ -6262,7 +6286,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18732",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18763-06",
@@ -6369,7 +6394,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18763",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Gobierno, Descentralización y Regionalización",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18800-07",
@@ -6480,7 +6506,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18800",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18802-07",
@@ -6611,7 +6638,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18802",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Oficio N° 21695. Comunica a la Comisión de Seguridad Ciudadana el acuerdo de la Sala, en orden a asignarle el proyecto radicado inicialmente en la Comisión de Constitución, Legislación, Justicia y Reglamento.",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18053-07",
@@ -6714,7 +6742,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18053",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18080-03",
@@ -6823,7 +6852,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18080",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Economía",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18217-07",
@@ -6969,7 +6999,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18217",
    "sintesis": "Primer trámite constitucional (Senado) · El Honorable Senador señor Vial adhiere al proyecto de ley",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18219-07",
@@ -7068,7 +7099,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18219",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18333-07",
@@ -7195,7 +7227,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18333",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta oficio N° 222-2026 de la Corte Suprema",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18369-07",
@@ -7305,7 +7338,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18369",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18395-07",
@@ -7422,7 +7456,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18395",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18407-25",
@@ -7530,7 +7565,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18407",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Seguridad Pública",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18416-07",
@@ -7641,7 +7677,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18416",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18443-07",
@@ -7794,7 +7831,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18443",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Oficio N° 21385. Comunica a la Comisión de Seguridad Ciudadana el acuerdo de la Sala, en orden a que le sea remitido del proyecto de ley, una vez que sea despachado por la Comisión de Constitución, Legislación, Justicia y Reglamento.",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18460-07",
@@ -7915,7 +7953,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18460",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18488-07",
@@ -8029,7 +8068,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18488",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18573-25",
@@ -8150,7 +8190,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18573",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Seguridad Ciudadana",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18582-07",
@@ -8261,7 +8302,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18582",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18604-07",
@@ -8378,7 +8420,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18604",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18609-07",
@@ -8479,7 +8522,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18609",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18611-07",
@@ -8582,7 +8626,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18611",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17432-07",
@@ -8693,7 +8738,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17432",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17446-17",
@@ -8796,7 +8842,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17446",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Derechos Humanos, Nacionalidad y Ciudadanía",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17515-07",
@@ -8914,7 +8961,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17515",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17520-17",
@@ -9051,7 +9099,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17520",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Oficio N° 20406. Deriva a la Comisión de Economía, Fomento; Micro, Pequeña y Mediana Empresa; Protección de los Consumidores y Turismo, el proyecto de ley asignado inicialmente a la Comisión de Derechos Humanos.",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17835-06",
@@ -9180,7 +9229,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17835",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta oficio N° 264-2025 de la Corte Suprema",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17881-25",
@@ -9291,7 +9341,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17881",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Seguridad Ciudadana",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "14982-07",
@@ -9466,7 +9517,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=14982",
    "sintesis": "Primer trámite constitucional (Senado) · Discusión general . Queda pendiente Se solicita segunda discusión, quedando terminada la primera.",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18353-07",
@@ -9577,7 +9629,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18353",
    "sintesis": "Primer trámite constitucional (C.Diputados) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "16475-05",
@@ -9937,7 +9990,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16475",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta del Mensaje 1033-373 que retira y hace presente la urgencia Simple",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17060-07",
@@ -10033,7 +10087,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17060",
    "sintesis": "Primer trámite constitucional (Senado) · Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "16621-05",
@@ -10798,7 +10853,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16621",
    "sintesis": "Tramitación terminada · Cuenta fallo del Tribunal Constitucional .",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "18216-05",
@@ -11907,7 +11963,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18216",
    "sintesis": "Tramitación terminada · Oficio de ley al Ejecutivo .",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17700-05",
@@ -12113,7 +12170,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16960",
    "sintesis": "Archivado · Archivado",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "12234-02",
@@ -14209,7 +14267,8 @@
    "link_ws_senado": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=12234",
    "sintesis": "Tramitación terminada · Oficio de ley al Ejecutivo .",
    "novedad": "",
-   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00"
+   "novedad_detectada": "2026-11-09T21:02:07.708998-03:00",
+   "no_revisado_en_corrida": true
   },
   {
    "boletin": "17142-05",
@@ -14385,687 +14444,7 @@
    "no_revisado_en_corrida": true
   }
  ],
- "descartados": [
-  {
-   "boletin": "17700-05",
-   "titulo": "Modifica la ley N° 20.880, sobre probidad en la función pública y prevención de los conflictos de intereses, en cuanto a la regulación de la declaración de intereses y patrimonio que debe efectuar el personal de las Fuerzas Armadas y de Orden y Seguridad Pública",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "12712-24",
-   "titulo": "Ley de Patrimonio Cultural",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "17870-05",
-   "titulo": "Ley de Presupuestos del Sector Público correspondiente al año 2026",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18384-08",
-   "titulo": "Ley de protección tarifaria eléctrica",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18031-24",
-   "titulo": "Ley sobre fomento a las artes de la visualidad",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "17142-05",
-   "titulo": "Ley de Presupuestos para el Sector Público correspondiente al año 2025",
-   "puntaje_pertinencia": 24.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "17611-15",
-   "titulo": "Regula el uso del espacio público",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18916-07",
-   "titulo": "Modifica la ley N° 20.593, que crea el Registro Nacional de Prófugos de la Justicia, para disponer la exhibición en los servicios higiénicos de los establecimientos que indica de un folleto con la identificación de condenados prófugos por delitos sexuales",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18903-07",
-   "titulo": "Modifica el Código de Procedimiento Civil para mejorar el acceso a la justicia de la ciudadanía",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18915-02",
-   "titulo": "Modifica el decreto ley N° 3.356, de 1980, que fija normas para ser aplicadas a los señores generales, almirantes y suboficiales mayores en retiro de las Fuerzas Armadas y Carabineros de Chile, con el propósito de autorizar el porte de armas de fuego al personal de Carabineros de Chile en retiro que acredite trayectoria e idoneidad",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18908-06",
-   "titulo": "Modifica ley orgánica constitucional sobre Gobierno y Administración Regional para introducir una nueva causal de notable abandono de deberes respecto de los gobernadores regionales",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18910-03",
-   "titulo": "Establece la participación de los trabajadores en los directorios de las empresas públicas",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18912-07",
-   "titulo": "Reforma la Constitución Política de la República para prohibir los impuestos específicos a los combustibles de uso vehicular, derogar los gravámenes establecidos en la ley N° 18.502 y poner término al Mecanismo de Estabilización de Precios de los Combustibles",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18901-07",
-   "titulo": "Modifica textos legales que indica en materia de investigación temprana de desapariciones, sanciona la obstrucción dolosa de la búsqueda y perfecciona la evaluación de medidas cautelares",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18902-06",
-   "titulo": "Modifica la ley N° 19.925, sobre expendio y consumo de bebidas alcohólicas, en lo que dice relación con las fiestas organizadas en discotecas y cabarés, y con la clausura de locales donde se produzcan disparos",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18896-07",
-   "titulo": "Reforma la Constitución Política de la República para prohibir la venta de empresas de propiedad estatal",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18897-07",
-   "titulo": "Modifica el decreto ley N° 321, de 1925, para exigir un periodo mayor de conducta intachable para postular a la libertad condicional a quien delinque mientras cumple su condena",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18888-03",
-   "titulo": "Proyecto de ley que modifica el Código de Comercio para regular la renegociación de contratos de transporte ante alzas en el precio de los combustibles y establece normas de transparencia y acceso a precios preferenciales",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18894-07",
-   "titulo": "Modifica la Constitución Política de la República para rebajar transitoriamente el impuesto específico a los combustibles en el evento que indica",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18892-07",
-   "titulo": "Reforma la Constitución Política de la República para incorporar el deber del Estado de considerar la sostenibilidad demográfica",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18893-07",
-   "titulo": "Prohíbe y sanciona el reclutamiento y la intermediación de personas en Chile para participar en conflictos armados en el extranjero",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18909-07",
-   "titulo": "Modifica la ley N.º 18.918, orgánica constitucional del Congreso Nacional, para establecer un informe de impacto fiscal municipal en los mensajes presidenciales que impongan o modifiquen obligaciones a municipalidades",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18885-05",
-   "titulo": "Establece medidas para contener las alzas de los precios de la gasolina automotriz y el petróleo diesel, y aliviar la carga financiera de las empresas de transporte de carga",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18891-07",
-   "titulo": "Modifica textos legales que indica para agravar la pena en los delitos cometidos por funcionarios públicos",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18887-07",
-   "titulo": "Modifica la Constitución Política de la República para eliminar el impuesto específico a los combustibles",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18880-07",
-   "titulo": "Modifica el Código Penal y el Código Procesal Penal para perfeccionar la legítima defensa en caso de ingreso no autorizado a la morada",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18881-25",
-   "titulo": "Deroga el sistema de reducción de condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18875-07",
-   "titulo": "Tipifica como delito el acceso a material pornográfico infantil",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18882-25",
-   "titulo": "Proyecto de ley que deroga la ley N°19.856 y establece un régimen transitorio para las solicitudes de reducción de condena en tramitación",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18870-07",
-   "titulo": "Modifica la Constitución Política de la República para incorporar como una obligación del Estado, la alimentación escolar en el ejercicio del derecho a la educación",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18867-07",
-   "titulo": "Modifica el Código Penal y otros cuerpos legales para aumentar las penas de los delitos sexuales contra niños, niñas y adolescentes; sancionar con presidio perpetuo el delito de violación y establecer el tratamiento farmacológico voluntario de inhibición del impulso sexual (castración química voluntaria) como requisito para acceder a la libertad condicional, a los permisos de salida y al indulto particular",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18859-07",
-   "titulo": "Proyecto de ley que regula el procedimiento de la acción constitucional de protección",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18868-07",
-   "titulo": "Modifica la Carta Fundamental para permitir el retiro de fondos previsionales",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18866-07",
-   "titulo": "Modifica el Código Penal para agravar las penas en el delito de secuestro",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18856-07",
-   "titulo": "Reforma la Constitución Política de la República en materia de designación de los miembros del Tribunal Constitucional",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18877-06",
-   "titulo": "Establece el deber de los municipios de transparentar activamente la destinación de los recursos recaudados directamente a través del permiso de circulación",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18864-03",
-   "titulo": "Modifica la Ley N° 20.423, del Sistema Institucional para el Desarrollo del Turismo, para establecer responsabilidad civil por los costos extraordinarios de búsqueda, rescate y salvamento ocasionados por dolo o culpa grave en actividades turísticas, deportivas o recreativas",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18862-07",
-   "titulo": "Modifica el Código Penal para agravar la responsabilidad penal en caso de administración desleal de una empresa estatal",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18852-03",
-   "titulo": "Proyecto de ley que modifica la Ley General de Cooperativas, con el objeto de fortalecer los estándares prudenciales de gestión de riesgo y transparencia de las cooperativas de ahorro y crédito",
-   "puntaje_pertinencia": 16.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18850-06",
-   "titulo": "Proyecto de ley que consagra un límite a la reelección de los dirigentes vecinales",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18849-07",
-   "titulo": "Modifica cuerpos legales que indica para excluir del indulto particular y de la reducción de condena a los condenados por delitos sexuales cometidos contra personas menores de edad",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18848-07",
-   "titulo": "Modifica el Código Penal para el caso de multirreincidencia de delitos",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18847-07",
-   "titulo": "Establece obligaciones de las asociaciones y fundaciones en relación con aportes provenientes del extranjero",
-   "puntaje_pertinencia": 16.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18846-03",
-   "titulo": "Modifica cuerpos legales que indica para establecer la inhabilidad de los directores y ejecutivos de las Administradoras de Fondos de Pensiones y de fondos de terceros que causen perjuicios a los fondos que administran",
-   "puntaje_pertinencia": 16.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18844-07",
-   "titulo": "Modifica la Carta Fundamental para establecer la imposibilidad del retiro de utilidades por parte de las administradoras de fondos de pensiones en caso de pérdidas atribuidas a decisiones de inversión cuyo riesgo haya sido advertido por el ente regulador",
-   "puntaje_pertinencia": 16.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18842-07",
-   "titulo": "Modifica la ley N° 19.856 y el Código Procesal Penal para precisar la aplicación inmediata de las exclusiones del artículo 17 al beneficio de reducción de condena e incorporar la participación de la víctima",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18837-06",
-   "titulo": "Modifica la ley N° 19.175, orgánica constitucional sobre Gobierno y Administración Regional, para eliminar la inhabilidad de los concejales para ser candidatos a consejero regional",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18836-06",
-   "titulo": "Modifica la ley N°18.695, orgánica constitucional de Municipalidades, con el propósito de eliminar la inhabilidad de los consejeros regionales para ser candidatos a alcalde o concejal",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18834-07",
-   "titulo": "Reforma la Constitución Política de la República para establecer mayores requisitos para acceder a cargos de elección popular",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18819-03",
-   "titulo": "Fomenta la industria de capital de riesgo, mediante la autorización a la Corporación de Fomento de la Producción para participar como aportante en fondos de fondos y en fondos de capital de riesgo",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18810-06",
-   "titulo": "Concede por especial gracia la nacionalidad chilena al ciudadano noruego Don Bernt Daniel Odfjell",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18835-07",
-   "titulo": "Regula la intervención de redes móviles como diligencia especial de investigación y establece un régimen reforzado para la captación excepcional del contenido de las comunicaciones",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18830-07",
-   "titulo": "Modifica cuerpos legales que indica para garantizar la protección de las víctimas en los procesos de otorgamiento de beneficios penitenciarios",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18804-07",
-   "titulo": "Proyecto de ley que, interpreta el artículo 17 de la ley N° 19.856, en materia de exclusión del beneficio de reducción de condena",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18805-07",
-   "titulo": "Proyecto de ley que modifica la ley N° 19.856, con el objeto de precisar los requisitos y las condiciones para acceder al beneficio de reducción de condena",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18806-07",
-   "titulo": "Proyecto de ley que modifica la ley Nº 19.856, que crea un sistema de reinserción social de los condenados sobre la base de la observación de buena conducta, y el Código Procesal Penal, con el objeto de introducir modificaciones al régimen del beneficio penitenciario de reducción de condena",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18817-07",
-   "titulo": "Modifica la Carta Fundamental para establece el deber de las Administradoras de Fondos de Pensiones de restituir a sus afiliados, hasta el monto de las comisiones cobradas, las pérdidas anuales de sus ahorros previsionales obligatorios y lo aplica a las pérdidas de 2026",
-   "puntaje_pertinencia": 16.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18826-06",
-   "titulo": "Modifica textos legales que indica para establecer un régimen de inhabilidades posteriores al ejercicio del cargo para ex autoridades y ex funcionarios del Ministerio de Obras Públicas",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18824-03",
-   "titulo": "Modifica la ley N° 19.496, que establece normas sobre protección de los derechos de los consumidores, para exigir que el tamaño de los envases guarde proporción con su contenido y de sancionar el espacio vacío injustificado",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18822-06",
-   "titulo": "Modifica la ley N° 20.285, sobre acceso a la información pública, para fortalecer la transparencia respecto de las personas que desempeñan funciones en la Administración del Estado",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18818-07",
-   "titulo": "Modifica la Carta Fundamental para establecer el deber de velar por la integridad y seguridad de los fondos de pensiones y la responsabilidad ante actuaciones que causen perjuicios en estos y en sus afiliados",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18792-07",
-   "titulo": "Modifica la Ley N.º 19.856 para precisar la aplicación de sus normas y el otorgamiento de los beneficios de reducción de condena",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18780-07",
-   "titulo": "Proyecto de ley que modifica el Código Procesal Penal para regular los traslados penitenciarios",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18793-07",
-   "titulo": "Modifica la ley N° 19.856 y el Código Procesal Penal para restringir la reducción de condena por delitos sexuales contra menores de edad y fortalecer la información y protección de sus víctimas durante la ejecución de la pena",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18794-07",
-   "titulo": "Modifica la ley N° 19.856 para excluir del beneficio de reducción de condena a las personas condenadas por delitos cometidos contra menores de edad",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18779-07",
-   "titulo": "Proyecto de ley que interpreta y modifica la ley N° 19.856, en materia de exclusión del beneficio de reducción de condena por delitos sexuales cometidos contra menores de edad",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18778-07",
-   "titulo": "Proyecto de reforma constitucional que fortalece la conducción estratégica del Estado en materia de seguridad nacional",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18777-07",
-   "titulo": "Proyecto de reforma constitucional que establece el Comando Conjunto de las Fuerzas Armadas",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18816-07",
-   "titulo": "Modifica el Código Penal para aumentar las penas del delito de abigeato en zonas rurales",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18781-06",
-   "titulo": "Modifica la ley N° 19.995 con el objeto de entregar igualdad de condiciones de competencia a los casinos y otras entidades establecidas por ley",
-   "puntaje_pertinencia": 16.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18815-06",
-   "titulo": "Modifica la ley N° 18.575, orgánica constitucional de Bases Generales de la Administración del Estado, para ampliar las incompatibilidades y establecer una inhabilidad de cuatro años a exautoridades y exfuncionarios directivos del Ministerio de Obras Públicas para desempeñarse en empresas concesionarias que mantengan contratos vigentes con el Estado",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18788-07",
-   "titulo": "Modifica la Carta Fundamental para restringir la aplicación retroactiva de beneficios penales en delitos sexuales",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18813-07",
-   "titulo": "Modifica el Código Orgánico de Tribunales con el objeto de establecer el deber de veracidad y verificación de los abogados y procuradores y sanciona la litigación temeraria y el abuso procesal",
-   "puntaje_pertinencia": 16.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18814-07",
-   "titulo": "Modifica la Constitución Política de la República para consagrar los principios de autonomía progresiva e interés superior del niño, niña o adolescente",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18764-07",
-   "titulo": "Sanciona la administración temeraria de los fondos de pensiones",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18812-07",
-   "titulo": "Reforma la Constitución Política de la República para garantizar la integridad de los fondos previsionales mediante la contratación de un seguro con cargo a las entidades administradoras en caso de pérdida o rentabilidad negativa",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18811-07",
-   "titulo": "Establece un estatuto de protección penal reforzada para los integrantes de las Fuerzas Armadas, de Orden y Seguridad Pública y Gendarmería de Chile",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18808-25",
-   "titulo": "Aumenta las multas por consumo de alcohol y drogas en espacios públicos y en particular, en recintos deportivos comunitarios",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18807-07",
-   "titulo": "Modifica el Código Procesal Penal para hacer improcedente el arresto domiciliario y la caución económica, y consagrar la prisión preventiva preferente por peligro de fuga tras veredicto o sentencia condenatoria por delitos sexuales cometidos contra menores de edad",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18801-07",
-   "titulo": "Modifica el Código Penal para incorporar como nueva agravante de la responsabilidad penal, el cometer el delito contra dirigentes vecinales y de organizaciones comunitarias o sociales, en razón o con ocasión del ejercicio de sus funciones",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18785-06",
-   "titulo": "Modifica la ley N° 18.834, sobre Estatuto Administrativo, para establecer un plazo máximo de duración del sumario administrativo y el cese de pleno derecho de la suspensión preventiva a su vencimiento",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18748-07",
-   "titulo": "Modifica el procedimiento de remoción de jueces por no haber tenido buen comportamiento",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18749-06",
-   "titulo": "Modifica la ley N° 20.730, con el objeto de prohibir el ejercicio del lobby a personas que mantienen un vínculo familiar con las autoridades que indica",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18783-03",
-   "titulo": "Establece la exhibición de precios netos y la información separada del impuesto al valor agregado al momento del pago",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18798-07",
-   "titulo": "Modifica el Código Penal para aumentar la pena a quienes graben, exhiban o difundan sus propios delitos en las redes sociales",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18797-06",
-   "titulo": "Modifica la ley N° 18.700, orgánica constitucional sobre votaciones populares y escrutinios, para prohibir a las autoridades públicas a la realización de inauguraciones y ceremonias de entrega de beneficios financiados con recursos públicos durante los treinta días anteriores a una elección o plebiscito",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18791-06",
-   "titulo": "Modifica leyes que indica con el objeto de establecer una duración determinada en el cargo de director de obras municipales",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18786-03",
-   "titulo": "Modifica diversos cuerpos legales para facilitar la formalización, funcionamiento y desarrollo de las MIPYMES",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18771-03",
-   "titulo": "Modifica la ley N° 19.496, que establece normas sobre protección de los derechos de los consumidores, con el objeto de regular la transparencia y veracidad de las ofertas anunciadas por los proveedores",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18773-07",
-   "titulo": "Modifica la Ley N° 20.084, que establece un sistema de responsabilidad de los adolescentes por infracciones a la ley penal, para impedir que residencias de protección especializada sean utilizadas como lugar de cumplimiento de medidas cautelares penales",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18776-02",
-   "titulo": "Modifica la ley N° 17.798, sobre control de armas, con objeto de perfeccionar la regulación de la heredabilidad de las armas de fuego inscritas",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18717-07",
-   "titulo": "Modifica diversos cuerpos legales, con el objeto de asegurar la investigación oportuna de la violencia de género y otorgar protección a las víctimas",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18770-07",
-   "titulo": "Modifica el Código procesal penal, para establecer sanción frente al incumplimiento del arresto domiciliario total",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18721-06",
-   "titulo": "Modifica el decreto ley Nº 3.063, de 1979, sobre Rentas Municipales, para agilizar el otorgamiento de la patente municipal a la micro y pequeña empresa",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18769-06",
-   "titulo": "Modifica el Decreto Ley N° 3.063, de 1979, sobre rentas municipales, para establecer el carácter obligatorio del otorgamiento de patentes provisorias en los casos que indica",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18766-06",
-   "titulo": "Modifica la ley N° 18.603, orgánica constitucional de los partidos políticos, para establecer la inhabilidad de afiliación y la cesación de la militancia de los condenados por los delitos que indica",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  },
-  {
-   "boletin": "18765-07",
-   "titulo": "Modifica cuerpos legales que indica para prevenir y sancionar la utilización maliciosa de sistemas de inteligencia artificial en la comisión de fraudes y estafas",
-   "puntaje_pertinencia": 0.0,
-   "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-11-30T04:24:52.616103-03:00"
-  }
- ],
+ "descartados": [],
  "novedades": 0,
  "catalogos": {
   "ejes": {
@@ -15117,13 +14496,13 @@
  },
  "auditoria": {
   "modo": "rapido",
-  "candidatos_descubiertos": 1633,
-  "boletines_consultados": 156,
-  "fichas_obtenidas": 156,
-  "consultas_fallidas": 0,
+  "candidatos_descubiertos": 62,
+  "boletines_consultados": 62,
+  "fichas_obtenidas": 0,
+  "consultas_fallidas": 62,
   "registros_publicados": 62,
-  "registros_conservados_sin_revisar": 3,
-  "descartados_por_pertinencia": 97,
+  "registros_conservados_sin_revisar": 62,
+  "descartados_por_pertinencia": 0,
   "retenidos_para_revision_manual": 8,
   "novedades_corrida": 0,
   "nuevos_en_cartera": 0,
@@ -15132,43 +14511,56 @@
   "canales": {
    "semillas": 15,
    "cartera": 62,
-   "senado_movimiento": 110,
+   "senado_movimiento": 0,
    "camara_anno": 0,
-   "camara_conciliacion_diaria": "ok",
-   "camara_diaria_resultados": 1586,
-   "camara_diaria_annos": [
-    2026,
-    2025
-   ]
+   "camara_conciliacion_diaria": "ya_ejecutada_hoy"
   },
   "cobertura_canales": [
    {
     "canal": "senado_movimiento",
     "llamadas": 1,
-    "resultados": 110,
-    "errores": [],
+    "resultados": 0,
+    "errores": [
+     "23/11/2026: HTTPError: HTTP Error 403: Forbidden"
+    ],
     "consultado": true
    },
    {
     "canal": "senado_boletin",
-    "llamadas": 156,
-    "resultados": 156,
-    "errores": [],
+    "llamadas": 62,
+    "resultados": 0,
+    "errores": [
+     "15975: HTTPError: HTTP Error 403: Forbidden",
+     "18407: HTTPError: HTTP Error 403: Forbidden",
+     "18373: HTTPError: HTTP Error 403: Forbidden",
+     "16808: HTTPError: HTTP Error 403: Forbidden",
+     "16764: HTTPError: HTTP Error 403: Forbidden",
+     "18080: HTTPError: HTTP Error 403: Forbidden"
+    ],
     "consultado": true
    },
    {
     "canal": "camara_boletin",
-    "llamadas": 156,
-    "resultados": 156,
-    "errores": [],
+    "llamadas": 62,
+    "resultados": 0,
+    "errores": [
+     "15975-25: HTTPError: HTTP Error 503: Service Unavailable",
+     "18407-25: HTTPError: HTTP Error 503: Service Unavailable",
+     "18373-07: HTTPError: HTTP Error 503: Service Unavailable",
+     "16808-25: HTTPError: HTTP Error 503: Service Unavailable",
+     "16764-03: HTTPError: HTTP Error 503: Service Unavailable",
+     "18080-03: HTTPError: HTTP Error 503: Service Unavailable"
+    ],
     "consultado": true
    },
    {
     "canal": "camara_anno",
-    "llamadas": 4,
-    "resultados": 1586,
-    "errores": [],
-    "consultado": true
+    "llamadas": 0,
+    "resultados": 0,
+    "errores": [
+     "no consultado en esta corrida"
+    ],
+    "consultado": false
    }
   ],
   "ultima_conciliacion": "2026-11-29T12:24:08.777211-03:00",
@@ -15179,6 +14571,6 @@
   "ventana_movimiento_dias": 7,
   "semillas_configuradas": 15,
   "boletines_excluidos": 0,
-  "segundos_corrida": 215.8
+  "segundos_corrida": 70.1
  }
 }
