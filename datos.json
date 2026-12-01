@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-30T18:00:18.211852-03:00",
- "generado_legible": "30/11/2026 18:00",
+ "generado": "2026-12-01T07:30:38.670519-03:00",
+ "generado_legible": "01/12/2026 07:30",
  "version_motor": "1.1.0-camara-bf-uso-dual",
  "modo_ejecucion": "rapido",
  "metricas": {
@@ -162,7 +162,7 @@
     "total": 9
    }
   ],
-  "generado": "2026-11-30T18:00:18.211852-03:00"
+  "generado": "2026-12-01T07:30:38.670519-03:00"
  },
  "proyectos": [
   {
@@ -14513,7 +14513,12 @@
    "cartera": 62,
    "senado_movimiento": 0,
    "camara_anno": 0,
-   "camara_conciliacion_diaria": "ya_ejecutada_hoy"
+   "camara_conciliacion_diaria": "sin_resultados_reintentar",
+   "camara_diaria_resultados": 0,
+   "camara_diaria_annos": [
+    2026,
+    2025
+   ]
   },
   "cobertura_canales": [
    {
@@ -14521,7 +14526,7 @@
     "llamadas": 1,
     "resultados": 0,
     "errores": [
-     "23/11/2026: HTTPError: HTTP Error 403: Forbidden"
+     "24/11/2026: HTTPError: HTTP Error 403: Forbidden"
     ],
     "consultado": true
    },
@@ -14555,12 +14560,15 @@
    },
    {
     "canal": "camara_anno",
-    "llamadas": 0,
+    "llamadas": 4,
     "resultados": 0,
     "errores": [
-     "no consultado en esta corrida"
+     "retornarMocionesXAnno 2026: HTTPError: HTTP Error 503: Service Unavailable",
+     "retornarMensajesXAnno 2026: HTTPError: HTTP Error 503: Service Unavailable",
+     "retornarMocionesXAnno 2025: HTTPError: HTTP Error 503: Service Unavailable",
+     "retornarMensajesXAnno 2025: HTTPError: HTTP Error 503: Service Unavailable"
     ],
-    "consultado": false
+    "consultado": true
    }
   ],
   "ultima_conciliacion": "2026-11-29T12:24:08.777211-03:00",
@@ -14571,6 +14579,6 @@
   "ventana_movimiento_dias": 7,
   "semillas_configuradas": 15,
   "boletines_excluidos": 0,
-  "segundos_corrida": 70.1
+  "segundos_corrida": 73.2
  }
 }
