@@ -2,28 +2,24 @@
   "esquema": "centro-monitor-1.0",
   "tipo": "legislativo",
   "estado": "activo",
-  "generado": "2026-12-01T07:30:38.670519-03:00",
-  "generado_legible": "01/12/2026 07:30",
-  "proyectos_total": 62,
-  "vigentes": 58,
-  "movimientos_recientes": 3,
-  "movimientos_30d": 8,
-  "novedades_corrida": 0,
+  "generado": "2026-12-02T07:30:44.863183-03:00",
+  "generado_legible": "02/12/2026 07:30",
+  "proyectos_total": 63,
+  "vigentes": 63,
+  "movimientos_recientes": 1,
+  "movimientos_30d": 6,
+  "novedades_corrida": 63,
   "impacto_directo": 9,
-  "con_urgencia": 4,
-  "prioridad_alta": 3,
-  "estancados_180d": 22,
+  "con_urgencia": 0,
+  "prioridad_alta": 0,
+  "estancados_180d": 32,
   "ultimo": {
-    "titulo": "Modifica el Código Penal, el Código Procesal Penal y la Ley N° 19.913, que crea la Unidad de Análisis Financiero y modifica diversas disposiciones en materia de lavado y blanqueo de activos, para fortalecer la persecución penal y patrimonial de las casas de juego ilegales",
-    "detalle": "Boletín 18914-07 · 25/11/2026 · Primer trámite constitucional (C.Diputados)",
-    "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18914-07",
-    "fecha": "2026-11-25T00:00:00-03:00"
+    "titulo": "Proyecto de ley que modifica diversos cuerpos legales en materia de persecución penal de los delitos de corrupción, comiso de ganancias ilícitas e inhabilidades posteriores al ejercicio de funciones públicas",
+    "detalle": "Boletín 18931-07 · 01/12/2026",
+    "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18931-07",
+    "fecha": "2026-12-01T00:00:00-03:00"
   },
   "serie_7d": [
-    {
-      "fecha": "2026-11-25",
-      "n": 2
-    },
     {
       "fecha": "2026-11-26",
       "n": 0
@@ -46,59 +42,63 @@
     },
     {
       "fecha": "2026-12-01",
+      "n": 1
+    },
+    {
+      "fecha": "2026-12-02",
       "n": 0
     }
   ],
   "alertas": [
     {
-      "severidad": "alta",
+      "severidad": "info",
+      "titulo": "Proyecto de ley que modifica diversos cuerpos legales en materia de persecución penal de los delitos de corrupción, comiso de ganancias ilícitas e inhabilidades posteriores al ejercicio de funciones públicas",
+      "detalle": "Boletín 18931-07 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
+      "fecha": "2026-12-01T00:00:00-03:00",
+      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18931-07",
+      "fuente": "LEGISLATIVO"
+    },
+    {
+      "severidad": "info",
       "titulo": "Modifica el Código Penal, el Código Procesal Penal y la Ley N° 19.913, que crea la Unidad de Análisis Financiero y modifica diversas disposiciones en materia de lavado y blanqueo de activos, para fortalecer la persecución penal y patrimonial de las casas de juego ilegales",
       "detalle": "Boletín 18914-07 · Nivel 1 · Impacto en la Ley 19.913 · Sin urgencia",
-      "fecha": "2026-11-25T00:00:00-03:00",
+      "fecha": "2026-11-19T11:24:49-03:00",
       "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18914-07",
       "fuente": "LEGISLATIVO"
     },
     {
       "severidad": "info",
-      "titulo": "Ley de Presupuestos para el Sector Público correspondiente al año 2027",
-      "detalle": "Boletín 18702-05 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
-      "fecha": "2026-11-25T00:00:00-03:00",
-      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18702-05",
-      "fuente": "LEGISLATIVO"
-    },
-    {
-      "severidad": "alta",
-      "titulo": "Crea la Comisión de Comercio Estratégico y regula la exportación de material de uso dual y de defensa y otras materias que indica.",
-      "detalle": "Boletín 14773-02 · Nivel 2 · Perímetro regulatorio · Simple urgencia",
-      "fecha": "2026-11-23T00:00:00-03:00",
-      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=14773-02",
+      "titulo": "Modifica la ley N° 19.856, para excluir del beneficio de reducción de condena a los condenados por narcotráfico, homicidio, delitos sexuales, secuestro, trata de personas, extorsión, crimen organizado y terrorismo",
+      "detalle": "Boletín 18878-07 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
+      "fecha": "2026-11-09T18:07:52-03:00",
+      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18878-07",
       "fuente": "LEGISLATIVO"
     },
     {
       "severidad": "info",
-      "titulo": "Crea el Subsistema de Inteligencia Económica y establece otras medidas para la prevención y alerta de actividades que digan relación con el crimen organizado",
-      "detalle": "Boletín 15975-25 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
-      "fecha": "2026-11-16T00:00:00-03:00",
-      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15975-25",
+      "titulo": "Modifica el Código Penal para sancionar el vuelo no autorizado de drones sobre los establecimientos penitenciarios y su entorno, y asegurar el comiso de las aeronaves utilizadas",
+      "detalle": "Boletín 18876-07 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
+      "fecha": "2026-11-09T15:22:01-03:00",
+      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18876-07",
       "fuente": "LEGISLATIVO"
     }
   ],
   "actividad": [
     {
-      "fecha": "2026-11-25T00:00:00-03:00",
-      "texto": "Boletín 18914-07: Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento"
+      "fecha": "2026-12-01T00:00:00-03:00",
+      "texto": "Boletín 18931-07:"
     },
     {
-      "fecha": "2026-11-25T00:00:00-03:00",
-      "texto": "Boletín 18702-05: Oficio aprobación de informe de Comisión Mixta a C.de Origen ."
+      "fecha": "2026-11-19T11:24:49-03:00",
+      "texto": "Boletín 18914-07:"
     },
     {
-      "fecha": "2026-11-23T00:00:00-03:00",
-      "texto": "Boletín 14773-02: Cuenta del Mensaje 478-374 que retira y hace presente la urgencia Simple"
+      "fecha": "2026-11-09T18:07:52-03:00",
+      "texto": "Boletín 18878-07:"
     },
     {
-      "fecha": "2026-11-16T00:00:00-03:00",
-      "texto": "Boletín 15975-25: Oficio N°."
+      "fecha": "2026-11-09T15:22:01-03:00",
+      "texto": "Boletín 18876-07:"
     }
   ]
 }
