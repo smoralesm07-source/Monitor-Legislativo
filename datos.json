@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-03T11:49:28.785159-03:00",
- "generado_legible": "03/12/2026 11:49",
+ "generado": "2026-12-04T05:54:17.624508-03:00",
+ "generado_legible": "04/12/2026 05:54",
  "version_motor": "1.1.0-camara-bf-uso-dual",
  "modo_ejecucion": "rapido",
  "metricas": {
@@ -132,7 +132,7 @@
     "total": 9
    }
   ],
-  "generado": "2026-12-03T11:49:28.785159-03:00"
+  "generado": "2026-12-04T05:54:17.624508-03:00"
  },
  "proyectos": [
   {
@@ -207,12 +207,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-11-19T11:24:49-03:00",
    "ultimo_movimiento_legible": "19/11/2026",
-   "dias_sin_movimiento": 14,
+   "dias_sin_movimiento": 15,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "19/11/2026",
-   "antiguedad_dias": 14,
+   "antiguedad_dias": 15,
    "prioridad": 34.5,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -297,12 +297,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-12-01T00:00:00-03:00",
    "ultimo_movimiento_legible": "01/12/2026",
-   "dias_sin_movimiento": 2,
+   "dias_sin_movimiento": 3,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "01/12/2026",
-   "antiguedad_dias": 2,
+   "antiguedad_dias": 3,
    "prioridad": 24.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -401,12 +401,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-06-15T00:00:00-04:00",
    "ultimo_movimiento_legible": "15/06/2026",
-   "dias_sin_movimiento": 171,
+   "dias_sin_movimiento": 172,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "15/06/2026",
-   "antiguedad_dias": 171,
+   "antiguedad_dias": 172,
    "prioridad": 24.0,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -491,12 +491,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-10-01T21:05:26-03:00",
    "ultimo_movimiento_legible": "01/10/2026",
-   "dias_sin_movimiento": 63,
+   "dias_sin_movimiento": 64,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "01/10/2026",
-   "antiguedad_dias": 63,
+   "antiguedad_dias": 64,
    "prioridad": 18.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -581,12 +581,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-04-17T00:00:00-04:00",
    "ultimo_movimiento_legible": "17/04/2024",
-   "dias_sin_movimiento": 960,
+   "dias_sin_movimiento": 961,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "17/04/2024",
-   "antiguedad_dias": 960,
+   "antiguedad_dias": 961,
    "prioridad": 16.5,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -686,12 +686,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-04-25T00:00:00-04:00",
    "ultimo_movimiento_legible": "25/04/2024",
-   "dias_sin_movimiento": 952,
+   "dias_sin_movimiento": 953,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "25/04/2024",
-   "antiguedad_dias": 952,
+   "antiguedad_dias": 953,
    "prioridad": 16.5,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -786,12 +786,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-06-11T00:00:00-04:00",
    "ultimo_movimiento_legible": "11/06/2024",
-   "dias_sin_movimiento": 905,
+   "dias_sin_movimiento": 906,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "11/06/2024",
-   "antiguedad_dias": 905,
+   "antiguedad_dias": 906,
    "prioridad": 16.5,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -873,12 +873,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-06-19T00:00:00-04:00",
    "ultimo_movimiento_legible": "19/06/2024",
-   "dias_sin_movimiento": 897,
+   "dias_sin_movimiento": 898,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "19/06/2024",
-   "antiguedad_dias": 897,
+   "antiguedad_dias": 898,
    "prioridad": 16.5,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -956,12 +956,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-10-07T00:00:00-03:00",
    "ultimo_movimiento_legible": "07/10/2024",
-   "dias_sin_movimiento": 787,
+   "dias_sin_movimiento": 788,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "07/10/2024",
-   "antiguedad_dias": 787,
+   "antiguedad_dias": 788,
    "prioridad": 16.5,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1055,12 +1055,12 @@
    "vigente": true,
    "ultimo_movimiento": "2025-10-10T00:00:00-03:00",
    "ultimo_movimiento_legible": "10/10/2025",
-   "dias_sin_movimiento": 419,
+   "dias_sin_movimiento": 420,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "10/10/2025",
-   "antiguedad_dias": 419,
+   "antiguedad_dias": 420,
    "prioridad": 16.5,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1153,12 +1153,12 @@
    "vigente": true,
    "ultimo_movimiento": "2025-05-19T00:00:00-04:00",
    "ultimo_movimiento_legible": "19/05/2025",
-   "dias_sin_movimiento": 563,
+   "dias_sin_movimiento": 564,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "19/05/2025",
-   "antiguedad_dias": 563,
+   "antiguedad_dias": 564,
    "prioridad": 16.5,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1243,12 +1243,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-11-05T17:45:02-03:00",
    "ultimo_movimiento_legible": "05/11/2026",
-   "dias_sin_movimiento": 28,
+   "dias_sin_movimiento": 29,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "05/11/2026",
-   "antiguedad_dias": 28,
+   "antiguedad_dias": 29,
    "prioridad": 11.7,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1332,12 +1332,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-11-09T15:22:01-03:00",
    "ultimo_movimiento_legible": "09/11/2026",
-   "dias_sin_movimiento": 24,
+   "dias_sin_movimiento": 25,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "09/11/2026",
-   "antiguedad_dias": 24,
+   "antiguedad_dias": 25,
    "prioridad": 11.7,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1426,12 +1426,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-11-09T18:07:52-03:00",
    "ultimo_movimiento_legible": "09/11/2026",
-   "dias_sin_movimiento": 24,
+   "dias_sin_movimiento": 25,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "09/11/2026",
-   "antiguedad_dias": 24,
+   "antiguedad_dias": 25,
    "prioridad": 11.7,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1521,12 +1521,12 @@
    "vigente": true,
    "ultimo_movimiento": "2022-01-04T00:00:00-03:00",
    "ultimo_movimiento_legible": "04/01/2022",
-   "dias_sin_movimiento": 1794,
+   "dias_sin_movimiento": 1795,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "04/01/2022",
-   "antiguedad_dias": 1794,
+   "antiguedad_dias": 1795,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1613,12 +1613,12 @@
    "vigente": true,
    "ultimo_movimiento": "2023-05-31T00:00:00-04:00",
    "ultimo_movimiento_legible": "31/05/2023",
-   "dias_sin_movimiento": 1282,
+   "dias_sin_movimiento": 1283,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "31/05/2023",
-   "antiguedad_dias": 1282,
+   "antiguedad_dias": 1283,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1706,12 +1706,12 @@
    "vigente": true,
    "ultimo_movimiento": "2023-08-01T00:00:00-04:00",
    "ultimo_movimiento_legible": "01/08/2023",
-   "dias_sin_movimiento": 1220,
+   "dias_sin_movimiento": 1221,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "01/08/2023",
-   "antiguedad_dias": 1220,
+   "antiguedad_dias": 1221,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1806,12 +1806,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-01-29T00:00:00-03:00",
    "ultimo_movimiento_legible": "29/01/2024",
-   "dias_sin_movimiento": 1039,
+   "dias_sin_movimiento": 1040,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "29/01/2024",
-   "antiguedad_dias": 1039,
+   "antiguedad_dias": 1040,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1901,12 +1901,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-04-01T00:00:00-03:00",
    "ultimo_movimiento_legible": "01/04/2024",
-   "dias_sin_movimiento": 976,
+   "dias_sin_movimiento": 977,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "01/04/2024",
-   "antiguedad_dias": 976,
+   "antiguedad_dias": 977,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -1990,12 +1990,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-08-07T00:00:00-04:00",
    "ultimo_movimiento_legible": "07/08/2024",
-   "dias_sin_movimiento": 848,
+   "dias_sin_movimiento": 849,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "07/08/2024",
-   "antiguedad_dias": 848,
+   "antiguedad_dias": 849,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2081,12 +2081,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-09-09T15:33:42-03:00",
    "ultimo_movimiento_legible": "09/09/2026",
-   "dias_sin_movimiento": 85,
+   "dias_sin_movimiento": 86,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "09/09/2026",
-   "antiguedad_dias": 85,
+   "antiguedad_dias": 86,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2170,12 +2170,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-09-30T00:00:00-03:00",
    "ultimo_movimiento_legible": "30/09/2026",
-   "dias_sin_movimiento": 64,
+   "dias_sin_movimiento": 65,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "30/09/2026",
-   "antiguedad_dias": 64,
+   "antiguedad_dias": 65,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2263,12 +2263,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-09-21T15:04:50-03:00",
    "ultimo_movimiento_legible": "21/09/2026",
-   "dias_sin_movimiento": 73,
+   "dias_sin_movimiento": 74,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "21/09/2026",
-   "antiguedad_dias": 73,
+   "antiguedad_dias": 74,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2351,12 +2351,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-10-07T00:00:00-03:00",
    "ultimo_movimiento_legible": "07/10/2026",
-   "dias_sin_movimiento": 57,
+   "dias_sin_movimiento": 58,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "07/10/2026",
-   "antiguedad_dias": 57,
+   "antiguedad_dias": 58,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2437,12 +2437,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-10-21T00:00:00-03:00",
    "ultimo_movimiento_legible": "21/10/2026",
-   "dias_sin_movimiento": 43,
+   "dias_sin_movimiento": 44,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "21/10/2026",
-   "antiguedad_dias": 43,
+   "antiguedad_dias": 44,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2523,12 +2523,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-10-14T13:23:09-03:00",
    "ultimo_movimiento_legible": "14/10/2026",
-   "dias_sin_movimiento": 50,
+   "dias_sin_movimiento": 51,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "14/10/2026",
-   "antiguedad_dias": 50,
+   "antiguedad_dias": 51,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2611,12 +2611,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-10-17T20:49:33-03:00",
    "ultimo_movimiento_legible": "17/10/2026",
-   "dias_sin_movimiento": 47,
+   "dias_sin_movimiento": 48,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "17/10/2026",
-   "antiguedad_dias": 47,
+   "antiguedad_dias": 48,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2700,12 +2700,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-11-02T17:27:05-03:00",
    "ultimo_movimiento_legible": "02/11/2026",
-   "dias_sin_movimiento": 31,
+   "dias_sin_movimiento": 32,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "02/11/2026",
-   "antiguedad_dias": 31,
+   "antiguedad_dias": 32,
    "prioridad": 10.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2784,12 +2784,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-01-12T00:00:00-03:00",
    "ultimo_movimiento_legible": "12/01/2026",
-   "dias_sin_movimiento": 325,
+   "dias_sin_movimiento": 326,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "12/01/2026",
-   "antiguedad_dias": 325,
+   "antiguedad_dias": 326,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2874,12 +2874,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-01-26T00:00:00-03:00",
    "ultimo_movimiento_legible": "26/01/2026",
-   "dias_sin_movimiento": 311,
+   "dias_sin_movimiento": 312,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "26/01/2026",
-   "antiguedad_dias": 311,
+   "antiguedad_dias": 312,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -2962,12 +2962,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-03-25T00:00:00-03:00",
    "ultimo_movimiento_legible": "25/03/2026",
-   "dias_sin_movimiento": 253,
+   "dias_sin_movimiento": 254,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "25/03/2026",
-   "antiguedad_dias": 253,
+   "antiguedad_dias": 254,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3059,12 +3059,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-04-22T00:00:00-04:00",
    "ultimo_movimiento_legible": "22/04/2026",
-   "dias_sin_movimiento": 225,
+   "dias_sin_movimiento": 226,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "22/04/2026",
-   "antiguedad_dias": 225,
+   "antiguedad_dias": 226,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3150,12 +3150,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-04-22T00:00:00-04:00",
    "ultimo_movimiento_legible": "22/04/2026",
-   "dias_sin_movimiento": 225,
+   "dias_sin_movimiento": 226,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "22/04/2026",
-   "antiguedad_dias": 225,
+   "antiguedad_dias": 226,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3230,12 +3230,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-04-22T00:00:00-04:00",
    "ultimo_movimiento_legible": "22/04/2026",
-   "dias_sin_movimiento": 225,
+   "dias_sin_movimiento": 226,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "22/04/2026",
-   "antiguedad_dias": 225,
+   "antiguedad_dias": 226,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3318,12 +3318,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-06-10T00:00:00-04:00",
    "ultimo_movimiento_legible": "10/06/2026",
-   "dias_sin_movimiento": 176,
+   "dias_sin_movimiento": 177,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "10/06/2026",
-   "antiguedad_dias": 176,
+   "antiguedad_dias": 177,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3405,12 +3405,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-06-16T00:00:00-04:00",
    "ultimo_movimiento_legible": "16/06/2026",
-   "dias_sin_movimiento": 170,
+   "dias_sin_movimiento": 171,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "16/06/2026",
-   "antiguedad_dias": 170,
+   "antiguedad_dias": 171,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3494,12 +3494,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-06-16T00:00:00-04:00",
    "ultimo_movimiento_legible": "16/06/2026",
-   "dias_sin_movimiento": 170,
+   "dias_sin_movimiento": 171,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "16/06/2026",
-   "antiguedad_dias": 170,
+   "antiguedad_dias": 171,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3582,12 +3582,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-06-24T00:00:00-04:00",
    "ultimo_movimiento_legible": "24/06/2026",
-   "dias_sin_movimiento": 162,
+   "dias_sin_movimiento": 163,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "24/06/2026",
-   "antiguedad_dias": 162,
+   "antiguedad_dias": 163,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3668,12 +3668,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-06-23T00:00:00-04:00",
    "ultimo_movimiento_legible": "23/06/2026",
-   "dias_sin_movimiento": 163,
+   "dias_sin_movimiento": 164,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "23/06/2026",
-   "antiguedad_dias": 163,
+   "antiguedad_dias": 164,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3759,12 +3759,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-06-24T00:00:00-04:00",
    "ultimo_movimiento_legible": "24/06/2026",
-   "dias_sin_movimiento": 162,
+   "dias_sin_movimiento": 163,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "24/06/2026",
-   "antiguedad_dias": 162,
+   "antiguedad_dias": 163,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3852,12 +3852,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-06-24T14:34:55-04:00",
    "ultimo_movimiento_legible": "24/06/2026",
-   "dias_sin_movimiento": 162,
+   "dias_sin_movimiento": 163,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "24/06/2026",
-   "antiguedad_dias": 162,
+   "antiguedad_dias": 163,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -3945,12 +3945,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-07-06T19:30:57-04:00",
    "ultimo_movimiento_legible": "06/07/2026",
-   "dias_sin_movimiento": 150,
+   "dias_sin_movimiento": 151,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "06/07/2026",
-   "antiguedad_dias": 150,
+   "antiguedad_dias": 151,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4036,12 +4036,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-07-21T00:00:00-04:00",
    "ultimo_movimiento_legible": "21/07/2026",
-   "dias_sin_movimiento": 135,
+   "dias_sin_movimiento": 136,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "21/07/2026",
-   "antiguedad_dias": 135,
+   "antiguedad_dias": 136,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4129,12 +4129,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-08-07T11:55:23-04:00",
    "ultimo_movimiento_legible": "07/08/2026",
-   "dias_sin_movimiento": 118,
+   "dias_sin_movimiento": 119,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "07/08/2026",
-   "antiguedad_dias": 118,
+   "antiguedad_dias": 119,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4217,12 +4217,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-08-13T00:00:00-04:00",
    "ultimo_movimiento_legible": "13/08/2026",
-   "dias_sin_movimiento": 112,
+   "dias_sin_movimiento": 113,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "13/08/2026",
-   "antiguedad_dias": 112,
+   "antiguedad_dias": 113,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4306,12 +4306,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-08-11T21:14:57-04:00",
    "ultimo_movimiento_legible": "11/08/2026",
-   "dias_sin_movimiento": 114,
+   "dias_sin_movimiento": 115,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "11/08/2026",
-   "antiguedad_dias": 114,
+   "antiguedad_dias": 115,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4387,12 +4387,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-08-19T00:00:00-04:00",
    "ultimo_movimiento_legible": "19/08/2026",
-   "dias_sin_movimiento": 106,
+   "dias_sin_movimiento": 107,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "19/08/2026",
-   "antiguedad_dias": 106,
+   "antiguedad_dias": 107,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4469,12 +4469,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-08-12T16:46:17-04:00",
    "ultimo_movimiento_legible": "12/08/2026",
-   "dias_sin_movimiento": 113,
+   "dias_sin_movimiento": 114,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "12/08/2026",
-   "antiguedad_dias": 113,
+   "antiguedad_dias": 114,
    "prioridad": 8.2,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4557,12 +4557,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-07-01T00:00:00-04:00",
    "ultimo_movimiento_legible": "01/07/2024",
-   "dias_sin_movimiento": 885,
+   "dias_sin_movimiento": 886,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "01/07/2024",
-   "antiguedad_dias": 885,
+   "antiguedad_dias": 886,
    "prioridad": 5.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4645,12 +4645,12 @@
    "vigente": true,
    "ultimo_movimiento": "2025-03-24T00:00:00-03:00",
    "ultimo_movimiento_legible": "24/03/2025",
-   "dias_sin_movimiento": 619,
+   "dias_sin_movimiento": 620,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "24/03/2025",
-   "antiguedad_dias": 619,
+   "antiguedad_dias": 620,
    "prioridad": 5.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4729,12 +4729,12 @@
    "vigente": true,
    "ultimo_movimiento": "2025-04-03T00:00:00-03:00",
    "ultimo_movimiento_legible": "03/04/2025",
-   "dias_sin_movimiento": 609,
+   "dias_sin_movimiento": 610,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "03/04/2025",
-   "antiguedad_dias": 609,
+   "antiguedad_dias": 610,
    "prioridad": 5.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4819,12 +4819,12 @@
    "vigente": true,
    "ultimo_movimiento": "2025-04-22T00:00:00-04:00",
    "ultimo_movimiento_legible": "22/04/2025",
-   "dias_sin_movimiento": 590,
+   "dias_sin_movimiento": 591,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "22/04/2025",
-   "antiguedad_dias": 590,
+   "antiguedad_dias": 591,
    "prioridad": 5.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4912,12 +4912,12 @@
    "vigente": true,
    "ultimo_movimiento": "2025-05-05T00:00:00-04:00",
    "ultimo_movimiento_legible": "05/05/2025",
-   "dias_sin_movimiento": 577,
+   "dias_sin_movimiento": 578,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "05/05/2025",
-   "antiguedad_dias": 577,
+   "antiguedad_dias": 578,
    "prioridad": 5.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -4997,12 +4997,12 @@
    "vigente": true,
    "ultimo_movimiento": "2025-09-10T00:00:00-03:00",
    "ultimo_movimiento_legible": "10/09/2025",
-   "dias_sin_movimiento": 449,
+   "dias_sin_movimiento": 450,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "10/09/2025",
-   "antiguedad_dias": 449,
+   "antiguedad_dias": 450,
    "prioridad": 5.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -5088,12 +5088,12 @@
    "vigente": true,
    "ultimo_movimiento": "2025-09-26T00:00:00-03:00",
    "ultimo_movimiento_legible": "26/09/2025",
-   "dias_sin_movimiento": 433,
+   "dias_sin_movimiento": 434,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "26/09/2025",
-   "antiguedad_dias": 433,
+   "antiguedad_dias": 434,
    "prioridad": 5.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -5247,12 +5247,12 @@
    "vigente": true,
    "ultimo_movimiento": "2026-06-09T00:00:00-04:00",
    "ultimo_movimiento_legible": "09/06/2026",
-   "dias_sin_movimiento": 177,
+   "dias_sin_movimiento": 178,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "09/06/2026",
-   "antiguedad_dias": 177,
+   "antiguedad_dias": 178,
    "prioridad": 3.8,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -5331,12 +5331,12 @@
    "vigente": true,
    "ultimo_movimiento": "2018-11-13T00:00:00-03:00",
    "ultimo_movimiento_legible": "13/11/2018",
-   "dias_sin_movimiento": 2942,
+   "dias_sin_movimiento": 2943,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "13/11/2018",
-   "antiguedad_dias": 2942,
+   "antiguedad_dias": 2943,
    "prioridad": 2.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -5412,12 +5412,12 @@
    "vigente": true,
    "ultimo_movimiento": "2022-05-18T00:00:00-04:00",
    "ultimo_movimiento_legible": "18/05/2022",
-   "dias_sin_movimiento": 1660,
+   "dias_sin_movimiento": 1661,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "18/05/2022",
-   "antiguedad_dias": 1660,
+   "antiguedad_dias": 1661,
    "prioridad": 2.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -5493,12 +5493,12 @@
    "vigente": true,
    "ultimo_movimiento": "2023-12-18T00:00:00-03:00",
    "ultimo_movimiento_legible": "18/12/2023",
-   "dias_sin_movimiento": 1081,
+   "dias_sin_movimiento": 1082,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "18/12/2023",
-   "antiguedad_dias": 1081,
+   "antiguedad_dias": 1082,
    "prioridad": 2.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -5570,12 +5570,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-08-16T00:00:00-04:00",
    "ultimo_movimiento_legible": "16/08/2024",
-   "dias_sin_movimiento": 839,
+   "dias_sin_movimiento": 840,
    "ultimo_tramite": "",
    "camara_actual": "Senado",
    "total_tramites": 0,
    "fecha_ingreso_legible": "16/08/2024",
-   "antiguedad_dias": 839,
+   "antiguedad_dias": 840,
    "prioridad": 2.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -5664,12 +5664,12 @@
    "vigente": true,
    "ultimo_movimiento": "2024-09-30T00:00:00-03:00",
    "ultimo_movimiento_legible": "30/09/2024",
-   "dias_sin_movimiento": 794,
+   "dias_sin_movimiento": 795,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "30/09/2024",
-   "antiguedad_dias": 794,
+   "antiguedad_dias": 795,
    "prioridad": 2.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -5742,12 +5742,12 @@
    "vigente": true,
    "ultimo_movimiento": "2025-09-30T00:00:00-03:00",
    "ultimo_movimiento_legible": "30/09/2025",
-   "dias_sin_movimiento": 429,
+   "dias_sin_movimiento": 430,
    "ultimo_tramite": "",
    "camara_actual": "Cámara de Diputados",
    "total_tramites": 0,
    "fecha_ingreso_legible": "30/09/2025",
-   "antiguedad_dias": 429,
+   "antiguedad_dias": 430,
    "prioridad": 2.6,
    "banda_prioridad": "baja",
    "factor_urgencia": 1.0,
@@ -5768,651 +5768,651 @@
    "titulo": "Ley de protección tarifaria eléctrica",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18031-24",
    "titulo": "Ley sobre fomento a las artes de la visualidad",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "17611-15",
    "titulo": "Regula el uso del espacio público",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18945-07",
    "titulo": "Proyecto de reforma constitucional que consagra el derecho al agua y al saneamiento",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18927-07",
    "titulo": "Modifica la ley N° 19.856, que crea un sistema de reinserción social de los condenados sobre la base de la observación de la buena conducta, para precisar la naturaleza administrativa del beneficio de reducción de condena y reforzar la protección de las víctimas de delitos sexuales cometidos contra menores de edad",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18942-06",
    "titulo": "Establece procedimiento general de rehabilitación de la nacionalidad chilena",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18941-07",
    "titulo": "Crea el tipo penal de tráfico de grandes cantidades de droga por vía marítima o aérea y establece agravantes que indica",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18939-07",
    "titulo": "Modifica la Carta Fundamental para establecer que la cuenta pública presidencial se lleve a efecto el primer domingo del mes de junio",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18938-07",
    "titulo": "Modifica el artículo 11 de la Carta Fundamental para establecer un procedimiento administrativo para la rehabilitación de la nacionalidad chilena",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18944-07",
    "titulo": "Proyecto de ley que modifica la ley N° 18.918, orgánica constitucional del Congreso Nacional, para regular las inasistencias de los parlamentarios por razones de salud y sancionar la utilización fraudulenta de justificativos médicos",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18932-07",
    "titulo": "Proyecto de ley que modifica el Código Penal y el Código Procesal Penal para agravar la responsabilidad penal por el uso de inteligencia artificial en la comisión de delitos y sancionar la generación y difusión no consentidas de representaciones íntimas o sexuales sintéticas",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18933-03",
    "titulo": "Proyecto de ley que modifica la ley N° 19.496, que establece normas sobre protección de los derechos de los consumidores, con el objeto de garantizar la libre elección de concesionarias para la mantención de vehículos motorizados y establecer un registro digital unificado de dichas mantenciones",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18940-05",
    "titulo": "Otorga reajuste general de remuneraciones a los trabajadores del sector público, concede aguinaldos que señala, concede otros beneficios que indica, y modifica diversos cuerpos legales",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18937-02",
    "titulo": "Modifica el decreto ley N°3356, de 1980, para permitir al personal en retiro de las Fuerzas Armadas y Carabineros de Chile, portar armas de fuego desde los grados que señala",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18936-07",
    "titulo": "Modifica el Código Procesal Penal para excluir la suspensión condicional del procedimiento respecto del maltrato de obra con lesiones leves cometido contra funcionarios de las Fuerzas Armadas, de Carabineros de chile, de la Policía de Investigaciones y de Gendarmería que se encuentren en servicio y en ejercicio de sus funciones",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18929-07",
    "titulo": "Reforma el artículo 8° de la Constitución Política de la República para establecer controles toxicológicos mediante muestra capilar a autoridades de los tres poderes del Estado",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18926-06",
    "titulo": "Modifica la ley N° 20.880, sobre declaraciones de intereses y patrimonio del personal policial de Carabineros de Chile y de la Policía de Investigaciones y de los fiscales del Ministerio Público",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18925-07",
    "titulo": "Modifica el Código Penal para establecer la legítima defensa privilegiada para el caso en que se impida o rechace la consumación del delito de femicidio previsto en el artículo 390 bis y 390 ter",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18924-06",
    "titulo": "Modifica cuerpos legales que indica con el objeto de sancionar penalmente el uso y el suministro de antecedentes simulados en los procedimientos de residencia y su intermediación lucrativa",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18920-07",
    "titulo": "Facilita la reconstitución de inscripciones conservatorias mediante la comunicación conjunta de observaciones subsanables y la exigencia de fundamentar las negativas, resguardando la posibilidad de acreditar la inscripción con antecedentes distintos de una copia auténtica",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18919-07",
    "titulo": "Modifica en el artículo 60 de la Constitución Política de la República para agregar como causal de cesación en el cargo de diputado o senador la suplantación o falsificación de firma y la adulteración de documentos oficiales en el ejercicio de la función parlamentaria",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18922-06",
    "titulo": "Modifica la ley N° 18.695, orgánica constitucional de Municipalidades, para habilitar a las municipalidades a interponer querellas por delitos de especial gravedad que afecten a sus comunidades",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18916-07",
    "titulo": "Modifica la ley N° 20.593, que crea el Registro Nacional de Prófugos de la Justicia, para disponer la exhibición en los servicios higiénicos de los establecimientos que indica de un folleto con la identificación de condenados prófugos por delitos sexuales",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18915-02",
    "titulo": "Modifica el decreto ley N° 3.356, de 1980, que fija normas para ser aplicadas a los señores generales, almirantes y suboficiales mayores en retiro de las Fuerzas Armadas y Carabineros de Chile, con el propósito de autorizar el porte de armas de fuego al personal de Carabineros de Chile en retiro que acredite trayectoria e idoneidad",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18903-07",
    "titulo": "Modifica el Código de Procedimiento Civil para mejorar el acceso a la justicia de la ciudadanía",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18912-07",
    "titulo": "Reforma la Constitución Política de la República para prohibir los impuestos específicos a los combustibles de uso vehicular, derogar los gravámenes establecidos en la ley N° 18.502 y poner término al Mecanismo de Estabilización de Precios de los Combustibles",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18910-03",
    "titulo": "Establece la participación de los trabajadores en los directorios de las empresas públicas",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18908-06",
    "titulo": "Modifica ley orgánica constitucional sobre Gobierno y Administración Regional para introducir una nueva causal de notable abandono de deberes respecto de los gobernadores regionales",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18902-06",
    "titulo": "Modifica la ley N° 19.925, sobre expendio y consumo de bebidas alcohólicas, en lo que dice relación con las fiestas organizadas en discotecas y cabarés, y con la clausura de locales donde se produzcan disparos",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18901-07",
    "titulo": "Modifica textos legales que indica en materia de investigación temprana de desapariciones, sanciona la obstrucción dolosa de la búsqueda y perfecciona la evaluación de medidas cautelares",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18897-07",
    "titulo": "Modifica el decreto ley N° 321, de 1925, para exigir un periodo mayor de conducta intachable para postular a la libertad condicional a quien delinque mientras cumple su condena",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18896-07",
    "titulo": "Reforma la Constitución Política de la República para prohibir la venta de empresas de propiedad estatal",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18888-03",
    "titulo": "Proyecto de ley que modifica el Código de Comercio para regular la renegociación de contratos de transporte ante alzas en el precio de los combustibles y establece normas de transparencia y acceso a precios preferenciales",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18894-07",
    "titulo": "Modifica la Constitución Política de la República para rebajar transitoriamente el impuesto específico a los combustibles en el evento que indica",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18893-07",
    "titulo": "Prohíbe y sanciona el reclutamiento y la intermediación de personas en Chile para participar en conflictos armados en el extranjero",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18909-07",
    "titulo": "Modifica la ley N.º 18.918, orgánica constitucional del Congreso Nacional, para establecer un informe de impacto fiscal municipal en los mensajes presidenciales que impongan o modifiquen obligaciones a municipalidades",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18892-07",
    "titulo": "Reforma la Constitución Política de la República para incorporar el deber del Estado de considerar la sostenibilidad demográfica",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18885-05",
    "titulo": "Establece medidas para contener las alzas de los precios de la gasolina automotriz y el petróleo diesel, y aliviar la carga financiera de las empresas de transporte de carga",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18891-07",
    "titulo": "Modifica textos legales que indica para agravar la pena en los delitos cometidos por funcionarios públicos",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18887-07",
    "titulo": "Modifica la Constitución Política de la República para eliminar el impuesto específico a los combustibles",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18880-07",
    "titulo": "Modifica el Código Penal y el Código Procesal Penal para perfeccionar la legítima defensa en caso de ingreso no autorizado a la morada",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18882-25",
    "titulo": "Proyecto de ley que deroga la ley N°19.856 y establece un régimen transitorio para las solicitudes de reducción de condena en tramitación",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18881-25",
    "titulo": "Deroga el sistema de reducción de condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18875-07",
    "titulo": "Tipifica como delito el acceso a material pornográfico infantil",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18870-07",
    "titulo": "Modifica la Constitución Política de la República para incorporar como una obligación del Estado, la alimentación escolar en el ejercicio del derecho a la educación",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18867-07",
    "titulo": "Modifica el Código Penal y otros cuerpos legales para aumentar las penas de los delitos sexuales contra niños, niñas y adolescentes; sancionar con presidio perpetuo el delito de violación y establecer el tratamiento farmacológico voluntario de inhibición del impulso sexual (castración química voluntaria) como requisito para acceder a la libertad condicional, a los permisos de salida y al indulto particular",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18859-07",
    "titulo": "Proyecto de ley que regula el procedimiento de la acción constitucional de protección",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18868-07",
    "titulo": "Modifica la Carta Fundamental para permitir el retiro de fondos previsionales",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18866-07",
    "titulo": "Modifica el Código Penal para agravar las penas en el delito de secuestro",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18856-07",
    "titulo": "Reforma la Constitución Política de la República en materia de designación de los miembros del Tribunal Constitucional",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18877-06",
    "titulo": "Establece el deber de los municipios de transparentar activamente la destinación de los recursos recaudados directamente a través del permiso de circulación",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18864-03",
    "titulo": "Modifica la Ley N° 20.423, del Sistema Institucional para el Desarrollo del Turismo, para establecer responsabilidad civil por los costos extraordinarios de búsqueda, rescate y salvamento ocasionados por dolo o culpa grave en actividades turísticas, deportivas o recreativas",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18862-07",
    "titulo": "Modifica el Código Penal para agravar la responsabilidad penal en caso de administración desleal de una empresa estatal",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18852-03",
    "titulo": "Proyecto de ley que modifica la Ley General de Cooperativas, con el objeto de fortalecer los estándares prudenciales de gestión de riesgo y transparencia de las cooperativas de ahorro y crédito",
    "puntaje_pertinencia": 16.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18850-06",
    "titulo": "Proyecto de ley que consagra un límite a la reelección de los dirigentes vecinales",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18849-07",
    "titulo": "Modifica cuerpos legales que indica para excluir del indulto particular y de la reducción de condena a los condenados por delitos sexuales cometidos contra personas menores de edad",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18848-07",
    "titulo": "Modifica el Código Penal para el caso de multirreincidencia de delitos",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18847-07",
    "titulo": "Establece obligaciones de las asociaciones y fundaciones en relación con aportes provenientes del extranjero",
    "puntaje_pertinencia": 16.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18846-03",
    "titulo": "Modifica cuerpos legales que indica para establecer la inhabilidad de los directores y ejecutivos de las Administradoras de Fondos de Pensiones y de fondos de terceros que causen perjuicios a los fondos que administran",
    "puntaje_pertinencia": 16.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18844-07",
    "titulo": "Modifica la Carta Fundamental para establecer la imposibilidad del retiro de utilidades por parte de las administradoras de fondos de pensiones en caso de pérdidas atribuidas a decisiones de inversión cuyo riesgo haya sido advertido por el ente regulador",
    "puntaje_pertinencia": 16.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18842-07",
    "titulo": "Modifica la ley N° 19.856 y el Código Procesal Penal para precisar la aplicación inmediata de las exclusiones del artículo 17 al beneficio de reducción de condena e incorporar la participación de la víctima",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18837-06",
    "titulo": "Modifica la ley N° 19.175, orgánica constitucional sobre Gobierno y Administración Regional, para eliminar la inhabilidad de los concejales para ser candidatos a consejero regional",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18836-06",
    "titulo": "Modifica la ley N°18.695, orgánica constitucional de Municipalidades, con el propósito de eliminar la inhabilidad de los consejeros regionales para ser candidatos a alcalde o concejal",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18834-07",
    "titulo": "Reforma la Constitución Política de la República para establecer mayores requisitos para acceder a cargos de elección popular",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18819-03",
    "titulo": "Fomenta la industria de capital de riesgo, mediante la autorización a la Corporación de Fomento de la Producción para participar como aportante en fondos de fondos y en fondos de capital de riesgo",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18810-06",
    "titulo": "Concede por especial gracia la nacionalidad chilena al ciudadano noruego Don Bernt Daniel Odfjell",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18835-07",
    "titulo": "Regula la intervención de redes móviles como diligencia especial de investigación y establece un régimen reforzado para la captación excepcional del contenido de las comunicaciones",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18830-07",
    "titulo": "Modifica cuerpos legales que indica para garantizar la protección de las víctimas en los procesos de otorgamiento de beneficios penitenciarios",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18804-07",
    "titulo": "Proyecto de ley que, interpreta el artículo 17 de la ley N° 19.856, en materia de exclusión del beneficio de reducción de condena",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18805-07",
    "titulo": "Proyecto de ley que modifica la ley N° 19.856, con el objeto de precisar los requisitos y las condiciones para acceder al beneficio de reducción de condena",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18806-07",
    "titulo": "Proyecto de ley que modifica la ley Nº 19.856, que crea un sistema de reinserción social de los condenados sobre la base de la observación de buena conducta, y el Código Procesal Penal, con el objeto de introducir modificaciones al régimen del beneficio penitenciario de reducción de condena",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18817-07",
    "titulo": "Modifica la Carta Fundamental para establece el deber de las Administradoras de Fondos de Pensiones de restituir a sus afiliados, hasta el monto de las comisiones cobradas, las pérdidas anuales de sus ahorros previsionales obligatorios y lo aplica a las pérdidas de 2026",
    "puntaje_pertinencia": 16.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18826-06",
    "titulo": "Modifica textos legales que indica para establecer un régimen de inhabilidades posteriores al ejercicio del cargo para ex autoridades y ex funcionarios del Ministerio de Obras Públicas",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18824-03",
    "titulo": "Modifica la ley N° 19.496, que establece normas sobre protección de los derechos de los consumidores, para exigir que el tamaño de los envases guarde proporción con su contenido y de sancionar el espacio vacío injustificado",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18822-06",
    "titulo": "Modifica la ley N° 20.285, sobre acceso a la información pública, para fortalecer la transparencia respecto de las personas que desempeñan funciones en la Administración del Estado",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18818-07",
    "titulo": "Modifica la Carta Fundamental para establecer el deber de velar por la integridad y seguridad de los fondos de pensiones y la responsabilidad ante actuaciones que causen perjuicios en estos y en sus afiliados",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18792-07",
    "titulo": "Modifica la Ley N.º 19.856 para precisar la aplicación de sus normas y el otorgamiento de los beneficios de reducción de condena",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18780-07",
    "titulo": "Proyecto de ley que modifica el Código Procesal Penal para regular los traslados penitenciarios",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18793-07",
    "titulo": "Modifica la ley N° 19.856 y el Código Procesal Penal para restringir la reducción de condena por delitos sexuales contra menores de edad y fortalecer la información y protección de sus víctimas durante la ejecución de la pena",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18794-07",
    "titulo": "Modifica la ley N° 19.856 para excluir del beneficio de reducción de condena a las personas condenadas por delitos cometidos contra menores de edad",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18779-07",
    "titulo": "Proyecto de ley que interpreta y modifica la ley N° 19.856, en materia de exclusión del beneficio de reducción de condena por delitos sexuales cometidos contra menores de edad",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18778-07",
    "titulo": "Proyecto de reforma constitucional que fortalece la conducción estratégica del Estado en materia de seguridad nacional",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18777-07",
    "titulo": "Proyecto de reforma constitucional que establece el Comando Conjunto de las Fuerzas Armadas",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18816-07",
    "titulo": "Modifica el Código Penal para aumentar las penas del delito de abigeato en zonas rurales",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18781-06",
    "titulo": "Modifica la ley N° 19.995 con el objeto de entregar igualdad de condiciones de competencia a los casinos y otras entidades establecidas por ley",
    "puntaje_pertinencia": 16.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18815-06",
    "titulo": "Modifica la ley N° 18.575, orgánica constitucional de Bases Generales de la Administración del Estado, para ampliar las incompatibilidades y establecer una inhabilidad de cuatro años a exautoridades y exfuncionarios directivos del Ministerio de Obras Públicas para desempeñarse en empresas concesionarias que mantengan contratos vigentes con el Estado",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18788-07",
    "titulo": "Modifica la Carta Fundamental para restringir la aplicación retroactiva de beneficios penales en delitos sexuales",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18813-07",
    "titulo": "Modifica el Código Orgánico de Tribunales con el objeto de establecer el deber de veracidad y verificación de los abogados y procuradores y sanciona la litigación temeraria y el abuso procesal",
    "puntaje_pertinencia": 16.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18814-07",
    "titulo": "Modifica la Constitución Política de la República para consagrar los principios de autonomía progresiva e interés superior del niño, niña o adolescente",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18764-07",
    "titulo": "Sanciona la administración temeraria de los fondos de pensiones",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18812-07",
    "titulo": "Reforma la Constitución Política de la República para garantizar la integridad de los fondos previsionales mediante la contratación de un seguro con cargo a las entidades administradoras en caso de pérdida o rentabilidad negativa",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18811-07",
    "titulo": "Establece un estatuto de protección penal reforzada para los integrantes de las Fuerzas Armadas, de Orden y Seguridad Pública y Gendarmería de Chile",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   },
   {
    "boletin": "18808-25",
    "titulo": "Aumenta las multas por consumo de alcohol y drogas en espacios públicos y en particular, en recintos deportivos comunitarios",
    "puntaje_pertinencia": 0.0,
    "motivo": "bajo umbral de pertinencia",
-   "revisado": "2026-12-03T11:49:28.785159-03:00"
+   "revisado": "2026-12-04T05:54:17.624508-03:00"
   }
  ],
  "novedades": 0,
@@ -6496,7 +6496,7 @@
     "llamadas": 1,
     "resultados": 0,
     "errores": [
-     "26/11/2026: HTTPError: HTTP Error 403: Forbidden"
+     "27/11/2026: HTTPError: HTTP Error 403: Forbidden"
     ],
     "consultado": true
    },
@@ -6537,6 +6537,6 @@
   "ventana_movimiento_dias": 7,
   "semillas_configuradas": 15,
   "boletines_excluidos": 0,
-  "segundos_corrida": 191.7
+  "segundos_corrida": 191.9
  }
 }
