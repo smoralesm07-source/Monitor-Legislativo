@@ -2,8 +2,8 @@
   "esquema": "centro-monitor-1.0",
   "tipo": "legislativo",
   "estado": "activo",
-  "generado": "2026-12-04T23:20:58.383140-03:00",
-  "generado_legible": "04/12/2026 23:20",
+  "generado": "2026-12-05T15:47:45.334286-03:00",
+  "generado_legible": "05/12/2026 15:47",
   "proyectos_total": 63,
   "vigentes": 63,
   "movimientos_recientes": 1,
@@ -20,10 +20,6 @@
     "fecha": "2026-12-01T00:00:00-03:00"
   },
   "serie_7d": [
-    {
-      "fecha": "2026-11-28",
-      "n": 0
-    },
     {
       "fecha": "2026-11-29",
       "n": 0
@@ -46,6 +42,10 @@
     },
     {
       "fecha": "2026-12-04",
+      "n": 0
+    },
+    {
+      "fecha": "2026-12-05",
       "n": 0
     }
   ],
