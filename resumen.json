@@ -2,8 +2,8 @@
   "esquema": "centro-monitor-1.0",
   "tipo": "legislativo",
   "estado": "activo",
-  "generado": "2026-12-13T18:13:34.098785-03:00",
-  "generado_legible": "13/12/2026 18:13",
+  "generado": "2026-12-14T10:23:25.024994-03:00",
+  "generado_legible": "14/12/2026 10:23",
   "proyectos_total": 63,
   "vigentes": 63,
   "movimientos_recientes": 0,
@@ -12,7 +12,7 @@
   "impacto_directo": 9,
   "con_urgencia": 0,
   "prioridad_alta": 0,
-  "estancados_180d": 35,
+  "estancados_180d": 37,
   "ultimo": {
     "titulo": "Proyecto de ley que modifica diversos cuerpos legales en materia de persecución penal de los delitos de corrupción, comiso de ganancias ilícitas e inhabilidades posteriores al ejercicio de funciones públicas",
     "detalle": "Boletín 18931-07 · 01/12/2026",
@@ -20,10 +20,6 @@
     "fecha": "2026-12-01T00:00:00-03:00"
   },
   "serie_7d": [
-    {
-      "fecha": "2026-12-07",
-      "n": 0
-    },
     {
       "fecha": "2026-12-08",
       "n": 0
@@ -46,6 +42,10 @@
     },
     {
       "fecha": "2026-12-13",
+      "n": 0
+    },
+    {
+      "fecha": "2026-12-14",
       "n": 0
     }
   ],
