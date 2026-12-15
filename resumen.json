@@ -2,28 +2,24 @@
   "esquema": "centro-monitor-1.0",
   "tipo": "legislativo",
   "estado": "activo",
-  "generado": "2026-12-14T10:23:25.024994-03:00",
-  "generado_legible": "14/12/2026 10:23",
-  "proyectos_total": 63,
-  "vigentes": 63,
+  "generado": "2026-12-15T08:16:09.297862-03:00",
+  "generado_legible": "15/12/2026 08:16",
+  "proyectos_total": 65,
+  "vigentes": 65,
   "movimientos_recientes": 0,
-  "movimientos_30d": 2,
-  "novedades_corrida": 0,
+  "movimientos_30d": 4,
+  "novedades_corrida": 2,
   "impacto_directo": 9,
   "con_urgencia": 0,
   "prioridad_alta": 0,
   "estancados_180d": 37,
   "ultimo": {
-    "titulo": "Proyecto de ley que modifica diversos cuerpos legales en materia de persecución penal de los delitos de corrupción, comiso de ganancias ilícitas e inhabilidades posteriores al ejercicio de funciones públicas",
-    "detalle": "Boletín 18931-07 · 01/12/2026",
-    "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18931-07",
-    "fecha": "2026-12-01T00:00:00-03:00"
+    "titulo": "18.918, orgánica constitucional del Congreso Nacional, para establecer restricciones a la participación de parlamentarios en viajes oficiales al extranjero, al otorgamiento de permisos constitucionales y al registro de pareos durante la tramitación de la Ley de Presupuestos del Sector Público",
+    "detalle": "Boletín 18953-07 · 02/12/2026",
+    "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18953-07",
+    "fecha": "2026-12-02T18:06:45-03:00"
   },
   "serie_7d": [
-    {
-      "fecha": "2026-12-08",
-      "n": 0
-    },
     {
       "fecha": "2026-12-09",
       "n": 0
@@ -47,9 +43,29 @@
     {
       "fecha": "2026-12-14",
       "n": 0
+    },
+    {
+      "fecha": "2026-12-15",
+      "n": 0
     }
   ],
   "alertas": [
+    {
+      "severidad": "info",
+      "titulo": "18.918, orgánica constitucional del Congreso Nacional, para establecer restricciones a la participación de parlamentarios en viajes oficiales al extranjero, al otorgamiento de permisos constitucionales y al registro de pareos durante la tramitación de la Ley de Presupuestos del Sector Público",
+      "detalle": "Boletín 18953-07 · Nivel 3 · Seguimiento · Sin urgencia",
+      "fecha": "2026-12-02T18:06:45-03:00",
+      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18953-07",
+      "fuente": "LEGISLATIVO"
+    },
+    {
+      "severidad": "info",
+      "titulo": "Modifica la ley N° 19.496, sobre protección de los derechos de los consumidores, con el objeto de introducir en las ofertas emitidas por bancos y otras instituciones financieras por medios electrónicos un certificado de autenticidad emanado de la misma institución",
+      "detalle": "Boletín 18948-03 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
+      "fecha": "2026-12-02T11:09:12-03:00",
+      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18948-03",
+      "fuente": "LEGISLATIVO"
+    },
     {
       "severidad": "info",
       "titulo": "Proyecto de ley que modifica diversos cuerpos legales en materia de persecución penal de los delitos de corrupción, comiso de ganancias ilícitas e inhabilidades posteriores al ejercicio de funciones públicas",
@@ -65,25 +81,17 @@
       "fecha": "2026-11-19T11:24:49-03:00",
       "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18914-07",
       "fuente": "LEGISLATIVO"
-    },
-    {
-      "severidad": "info",
-      "titulo": "Modifica la ley N° 19.856, para excluir del beneficio de reducción de condena a los condenados por narcotráfico, homicidio, delitos sexuales, secuestro, trata de personas, extorsión, crimen organizado y terrorismo",
-      "detalle": "Boletín 18878-07 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
-      "fecha": "2026-11-09T18:07:52-03:00",
-      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18878-07",
-      "fuente": "LEGISLATIVO"
-    },
-    {
-      "severidad": "info",
-      "titulo": "Modifica el Código Penal para sancionar el vuelo no autorizado de drones sobre los establecimientos penitenciarios y su entorno, y asegurar el comiso de las aeronaves utilizadas",
-      "detalle": "Boletín 18876-07 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
-      "fecha": "2026-11-09T15:22:01-03:00",
-      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18876-07",
-      "fuente": "LEGISLATIVO"
     }
   ],
   "actividad": [
+    {
+      "fecha": "2026-12-02T18:06:45-03:00",
+      "texto": "Boletín 18953-07:"
+    },
+    {
+      "fecha": "2026-12-02T11:09:12-03:00",
+      "texto": "Boletín 18948-03:"
+    },
     {
       "fecha": "2026-12-01T00:00:00-03:00",
       "texto": "Boletín 18931-07:"
@@ -91,14 +99,6 @@
     {
       "fecha": "2026-11-19T11:24:49-03:00",
       "texto": "Boletín 18914-07:"
-    },
-    {
-      "fecha": "2026-11-09T18:07:52-03:00",
-      "texto": "Boletín 18878-07:"
-    },
-    {
-      "fecha": "2026-11-09T15:22:01-03:00",
-      "texto": "Boletín 18876-07:"
     }
   ]
 }
