@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T15:42:20.317743-03:00",
- "generado_legible": "18/12/2026 15:42",
+ "generado": "2026-12-18T20:27:32.173643-03:00",
+ "generado_legible": "18/12/2026 20:27",
  "version_motor": "1.1.0-camara-bf-uso-dual",
  "modo_ejecucion": "rapido",
  "metricas": {
@@ -132,7 +132,7 @@
     "total": 9
    }
   ],
-  "generado": "2026-12-18T15:42:20.317743-03:00"
+  "generado": "2026-12-18T20:27:32.173643-03:00"
  },
  "proyectos": [
   {
@@ -6016,6 +6016,6 @@
   "ventana_movimiento_dias": 7,
   "semillas_configuradas": 15,
   "boletines_excluidos": 0,
-  "segundos_corrida": 82.6
+  "segundos_corrida": 81.9
  }
 }
