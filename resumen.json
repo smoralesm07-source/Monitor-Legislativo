@@ -2,22 +2,22 @@
   "esquema": "centro-monitor-1.0",
   "tipo": "legislativo",
   "estado": "activo",
-  "generado": "2026-12-24T05:33:12.790744-03:00",
-  "generado_legible": "24/12/2026 05:33",
+  "generado": "2026-12-24T14:06:57.199450-03:00",
+  "generado_legible": "24/12/2026 14:06",
   "proyectos_total": 67,
   "vigentes": 67,
-  "movimientos_recientes": 0,
-  "movimientos_30d": 0,
-  "novedades_corrida": 0,
-  "impacto_directo": 0,
+  "movimientos_recientes": 2,
+  "movimientos_30d": 5,
+  "novedades_corrida": 2,
+  "impacto_directo": 9,
   "con_urgencia": 0,
   "prioridad_alta": 0,
-  "estancados_180d": 4,
+  "estancados_180d": 41,
   "ultimo": {
-    "titulo": "Modifica la Ley de Tránsito, en materia de decomiso de mercaderías y de subasta de vehículos retirados de circulación",
-    "detalle": "Boletín 17835-06 · 10/09/2025",
-    "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=17835-06",
-    "fecha": "2025-09-10T00:00:00-03:00"
+    "titulo": "Modifica la ley N° 20.393 para incorporar determinados delitos de connotación sexual contra menores de edad al catálogo de delitos por los cuales pueden responder penalmente las empresas proveedoras de servicios tecnológicos y de telecomunicaciones",
+    "detalle": "Boletín 18999-07 · 22/12/2026",
+    "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18999-07",
+    "fecha": "2026-12-22T00:00:00-03:00"
   },
   "serie_7d": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "fecha": "2026-12-22",
-      "n": 0
+      "n": 1
     },
     {
       "fecha": "2026-12-23",
@@ -52,53 +52,53 @@
   "alertas": [
     {
       "severidad": "info",
-      "titulo": "Modifica la Ley de Tránsito, en materia de decomiso de mercaderías y de subasta de vehículos retirados de circulación",
-      "detalle": "Boletín 17835-06 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
-      "fecha": "2025-09-10T00:00:00-03:00",
-      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=17835-06",
+      "titulo": "Modifica la ley N° 20.393 para incorporar determinados delitos de connotación sexual contra menores de edad al catálogo de delitos por los cuales pueden responder penalmente las empresas proveedoras de servicios tecnológicos y de telecomunicaciones",
+      "detalle": "Boletín 18999-07 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
+      "fecha": "2026-12-22T00:00:00-03:00",
+      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18999-07",
       "fuente": "LEGISLATIVO"
     },
     {
       "severidad": "info",
-      "titulo": "Establece la obligación de incorporar la debida diligencia en derechos humanos a las empresas que operen en territorio nacional",
-      "detalle": "Boletín 17520-17 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
-      "fecha": "2025-05-05T00:00:00-04:00",
-      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=17520-17",
+      "titulo": "Tipifica el delito de torturas ejecutado por particulares en contexto de crimen organizado",
+      "detalle": "Boletín 19006-07 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
+      "fecha": "2026-12-17T09:46:49-03:00",
+      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=19006-07",
       "fuente": "LEGISLATIVO"
     },
     {
       "severidad": "info",
-      "titulo": "Establece y regula la debida diligencia de las empresas en el respeto a los derechos humanos, el medio ambiente y el cambio climático",
-      "detalle": "Boletín 17446-17 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
-      "fecha": "2025-04-03T00:00:00-03:00",
-      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=17446-17",
+      "titulo": "18.918, orgánica constitucional del Congreso Nacional, para establecer restricciones a la participación de parlamentarios en viajes oficiales al extranjero, al otorgamiento de permisos constitucionales y al registro de pareos durante la tramitación de la Ley de Presupuestos del Sector Público",
+      "detalle": "Boletín 18953-07 · Nivel 3 · Seguimiento · Sin urgencia",
+      "fecha": "2026-12-02T18:06:45-03:00",
+      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18953-07",
       "fuente": "LEGISLATIVO"
     },
     {
       "severidad": "info",
-      "titulo": "Modifica la Ley General de Bancos, para exceptuar del secreto bancario a las autoridades que señala",
-      "detalle": "Boletín 17038-03 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
-      "fecha": "2024-08-07T00:00:00-04:00",
-      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=17038-03",
+      "titulo": "Modifica la ley N° 19.496, sobre protección de los derechos de los consumidores, con el objeto de introducir en las ofertas emitidas por bancos y otras instituciones financieras por medios electrónicos un certificado de autenticidad emanado de la misma institución",
+      "detalle": "Boletín 18948-03 · Nivel 2 · Perímetro regulatorio · Sin urgencia",
+      "fecha": "2026-12-02T11:09:12-03:00",
+      "link": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18948-03",
       "fuente": "LEGISLATIVO"
     }
   ],
   "actividad": [
     {
-      "fecha": "2025-09-10T00:00:00-03:00",
-      "texto": "Boletín 17835-06:"
+      "fecha": "2026-12-22T00:00:00-03:00",
+      "texto": "Boletín 18999-07:"
     },
     {
-      "fecha": "2025-05-05T00:00:00-04:00",
-      "texto": "Boletín 17520-17:"
+      "fecha": "2026-12-17T09:46:49-03:00",
+      "texto": "Boletín 19006-07:"
     },
     {
-      "fecha": "2025-04-03T00:00:00-03:00",
-      "texto": "Boletín 17446-17:"
+      "fecha": "2026-12-02T18:06:45-03:00",
+      "texto": "Boletín 18953-07:"
     },
     {
-      "fecha": "2024-08-07T00:00:00-04:00",
-      "texto": "Boletín 17038-03:"
+      "fecha": "2026-12-02T11:09:12-03:00",
+      "texto": "Boletín 18948-03:"
     }
   ]
 }
